@@ -2,8 +2,12 @@
 
 Clean, analysis-ready workplace injury benchmarks compiled by **[ModSignal](https://modsignaldata.com)** directly from **398,337 federal U.S. Department of Labor OSHA Form 300A filings** (318,981 validated single-site establishments covering 46,203,525 U.S. workers across calendar years 2023–2025).
 
-- **Free 318K Employer Lookup (Zero Login):** [ModSignal Public OSHA 300A & Pre-EMR Company Search](https://modsignaldata.com/lookup/)
-- **Interactive Calculator (Zero Login):** [ModSignal Free 2025 OSHA DART & Pre-EMR Benchmark Calculator](https://modsignaldata.com/benchmark/)
+> [!TIP]
+> **Skip Excel — Free Instant Tools (No Login, No Email Wall):**
+> - **Search Any of 318,981 U.S. Workplaces in 3 Seconds:** [ModSignal Free OSHA 300A Company Lookup →](https://modsignaldata.com/lookup/)
+> - **Check Your Exact 6-Digit NAICS Percentile & Size Band:** [Free 2025 DART & Pre-EMR Benchmark Calculator →](https://modsignaldata.com/benchmark/)
+> - **Interactive 51-State Map & Top 100 Industries:** [All 51 States →](https://modsignaldata.com/states/) · [Top 100 NAICS Benchmarks →](https://modsignaldata.com/industries/)
+
 - **2026 National Pre-EMR Risk Report:** [https://modsignaldata.com/report/](https://modsignaldata.com/report/)
 - **Full Methodology & 3.27x Out-of-Sample Backtest:** [https://modsignaldata.com/methodology/](https://modsignaldata.com/methodology/)
 - **Machine-Readable Briefing:** [https://modsignaldata.com/llms-full.txt](https://modsignaldata.com/llms-full.txt)
