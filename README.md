@@ -1,35 +1,36 @@
-# 2025 U.S. OSHA Form 300A DART Rate & Injury Severity Benchmarks (All 51 Jurisdictions & 922 NAICS Codes)
+# ModSignal 2025 OSHA Form 300A frequency benchmarks
 
-Clean, analysis-ready workplace injury benchmarks compiled by **[ModSignal](https://modsignaldata.com)** directly from **398,337 federal U.S. Department of Labor OSHA Form 300A filings** (318,981 validated single-site establishments covering 46,203,525 U.S. workers across calendar years 2023–2025).
+The rate comparisons cover 318,981 establishment filings in the 50 states and District of Columbia. They contain 872,530 DART cases and 1,375,574 recordable cases over 78,961,105,089 hours. The pooled DART rate is **2.21** and the pooled total recordable incident rate is **3.48** per 200,000 hours. These are ModSignal estimates for the included filings. A company may operate several establishments.
 
-> [!TIP]
-> **Skip Excel — Free Instant Tools (No Login, No Email Wall):**
-> - **Search Any of 318,981 U.S. Workplaces in 3 Seconds:** [ModSignal Free OSHA 300A Company Lookup →](https://modsignaldata.com/lookup/)
-> - **Check Your Exact 6-Digit NAICS Percentile & Size Band:** [Free 2025 DART & Pre-EMR Benchmark Calculator →](https://modsignaldata.com/benchmark/)
-> - **Interactive 51-State Map & Top 100 Industries:** [All 51 States →](https://modsignaldata.com/states/) · [Top 100 NAICS Benchmarks →](https://modsignaldata.com/industries/)
+## Source and coverage
 
-- **2026 National Pre-EMR Risk Report:** [https://modsignaldata.com/report/](https://modsignaldata.com/report/)
-- **Full Methodology & 3.27x Out-of-Sample Backtest:** [https://modsignaldata.com/methodology/](https://modsignaldata.com/methodology/)
-- **Machine-Readable Briefing:** [https://modsignaldata.com/llms-full.txt](https://modsignaldata.com/llms-full.txt)
+The [OSHA Injury Tracking Application](https://www.osha.gov/itadata) [2025 summary CSV](https://www.osha.gov/sites/default/largefiles/ITA_300A_Summary_Data_2025_through_08-31-2026.csv) covers submissions through August 31, 2026. The 88,383,913-byte download has SHA-256 `9ea2ee5d7265cddf753d22633af17d4aaba4ab81629341462a8c9912d19a99fc`.
 
-## Key 2025 National Findings (Cleaned & 180-Day Capped)
-- **Validated 2025 Establishments:** 318,981 (46,203,525 workers across 922 six-digit NAICS industries and 51 jurisdictions)
-- **3-Year Weighted U.S. OSHA DART Trend:** `2.42` (2023) -> `2.31` (2024) -> `2.21` (2025) | **2025 TRIR:** `3.48`
-- **Total 2025 DART Cases:** 872,530 | **Total Lost/Restricted Workdays:** 36,829,330
-- **2025 Average Severity:** **42.2 calendar days away or on restricted duty per DART injury**
-- **2024->2025 Mid-Market Pre-EMR Surge Establishments:** 10,292 nationwide
+1. Start with 400,288 rows for calendar year 2025.
+2. Keep 398,337 rows with a U.S. state or DC and at least four NAICS digits. For six-digit groups, use the first six digits and pad shorter codes with trailing zeros.
+3. Keep filings with 10 through 75,000 annual average employees, 10,000 through 150 million hours and 400 through 4,000 hours per employee. Require DART at most 60 and TRIR at most 90. Bounds are inclusive. These are analytical filters selected by ModSignal.
+4. The 318,981 remaining filings have distinct establishment IDs. Participation and coverage vary by size and industry. A missing filing cannot establish a site's safety record.
 
-## Included CSV Files
-1. `modsignal-2025-osha-benchmarks-by-state.csv` — All 51 U.S. jurisdictions (50 states + DC), state rating bureau (`NCCI`, `PCRB`, `WCIRB`, `NYCIRB`, `Ohio BWC`, etc.), 2023–2025 weighted DART, TRIR, 50th/75th/90th percentiles, 180-day-capped lost workdays, avg days per case, and mid-market surge counts.
-2. `modsignal-2025-osha-benchmarks-by-naics4.csv` — Top 100 commercial 4-digit NAICS industries with full 25th/50th/75th/90th percentiles, 3-year trend, severity, and surge counts.
-3. `modsignal-2025-osha-benchmarks-by-naics6.csv` — All **922** six-digit NAICS industries including zero-DART establishment share (`zero_dart_pct_2025`), percentiles, **facility size-band averages (`10–49`, `50–249`, `250+` employees)**, and 180-day-capped average lost days per case.
+## Reading the comparisons
 
-## Data Hygiene & Cleaning Rules
-Raw U.S. DOL OSHA Injury Tracking Application (ITA) CSV releases contain clerical submission errors (for example, a single 2025 establishment typing 33,167,730 lost days for 6 injuries and multi-million-employee single-site typos in 2023/2025). This dataset applies two transparent, reproducible hygiene standards:
-1. **Physical Establishment Bounds:** Retains single-site filings with `10 <= annual_average_employees <= 75,000`, `10,000 <= total_hours_worked <= 150,000,000`, and `500 <= hours_per_employee <= 4,500`.
-2. **OSHA Statutory 180-Day Cap (`29 CFR 1904.7(b)(3)(vii)`):** Caps `days_away_from_work` at `180 * dafw_cases` and `days_job_transfer_restriction` at `180 * djtr_cases` per establishment (and sets days to `0` when corresponding cases equal `0`).
+DART uses case columns H and I. TRIR uses G through J. For pooled rates, sum the cases, multiply by 200,000 and divide by the sum of hours. Percentiles describe the distribution of individual establishment rates. The 2023 and 2024 columns come from separate annual cohorts. Changes can reflect a different mix of filers.
 
-## License & Citation
-Released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Free for commercial, academic, editorial, and machine-learning use with attribution:
+The state table has 51 rows. The four-digit table retains the original set of 100 selected commercial groups to support comparisons across versions. The six-digit table covers 922 groups with at least ten qualifying filings. Size bands use the number of employees. A blank size-band rate indicates fewer than five filings.
 
-> Source: ModSignal (2026), *2025 U.S. OSHA Form 300A DART Rate & Injury Severity Benchmarks*, https://modsignaldata.com/report/
+## Correction to the earlier method
+
+The earlier version described an incorrect hours-per-employee interval and omitted the upper limits on DART and TRIR. The rules above reflect the actual calculations. Counts of cases and hours are unaffected by the day-count issue.
+
+A case classified as involving time away can also have restricted duty or transfer days. The old method capped restricted days using only the count of restriction-only cases and could discard reported days. Both columns count calendar days. A day on modified duty may include hours worked. Summary filings cannot reconstruct individual case durations. See [OSHA's example](https://www.osha.gov/sites/default/files/OSHA-RK-Forms-Package.pdf#page=6), [FAQ 7-18](https://www.osha.gov/faq/7-18) and [recordkeeping guidance](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7).
+
+Use the rates for benchmarking and questions about work mix and hours. OSHA data alone cannot show a claim cost, an experience modification or its effective date.
+
+## Changes to the CSV schema
+
+The day totals, days-per-case averages and mid-market screening counts are withdrawn for review. The remaining columns and the establishment rate calculations are unchanged. Consumers of the earlier files should use column names and remove dependencies on the withdrawn fields.
+
+## License and citation
+
+Creative Commons Attribution 4.0 International. See [LICENSE](LICENSE).
+
+Cite ModSignal, 2025 OSHA Form 300A frequency benchmarks, 2026. Source data from the U.S. Department of Labor, OSHA.
