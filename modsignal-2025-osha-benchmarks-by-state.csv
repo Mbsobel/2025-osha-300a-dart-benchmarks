@@ -1,52 +1,52 @@
-state_abbr,state_name,rating_bureau,bureau_type,filings_2025,validated_sites_2025,employees_2025,dart_2023,dart_2024,dart_2025,trir_2025,p50_dart_2025,p75_dart_2025,p90_dart_2025,dart_cases_2025,federal_sir_2024_2025,source_url
-AL,Alabama,NCCI,NCCI State,5700,4790,590235,2.05,1.93,1.81,2.87,0.45,3.0,6.17,9882,613,https://modsignaldata.com/states/alabama/
-AK,Alaska,NCCI,NCCI State,1817,1119,107504,2.45,2.5,2.3,3.83,0.0,2.87,6.94,2167,15,https://modsignaldata.com/states/alaska/
-AZ,Arizona,NCCI,NCCI State,8464,6489,939381,2.43,2.43,2.3,3.63,0.61,3.75,7.11,18361,14,https://modsignaldata.com/states/arizona/
-AR,Arkansas,NCCI,NCCI State,3509,2901,360776,1.77,1.67,1.49,2.73,0.0,2.38,5.21,4829,357,https://modsignaldata.com/states/arkansas/
-CA,California,WCIRB,Independent Bureau,43879,32145,5947989,2.86,2.56,2.45,3.64,1.53,4.87,8.97,124253,88,https://modsignaldata.com/states/california/
-CO,Colorado,NCCI,NCCI State,7212,5656,662938,2.86,2.71,2.65,4.13,0.96,4.42,8.32,15142,489,https://modsignaldata.com/states/colorado/
-CT,Connecticut,NCCI,NCCI State,5320,4248,613797,3.33,3.36,3.03,4.56,1.77,5.07,9.37,15000,188,https://modsignaldata.com/states/connecticut/
-DE,Delaware,DCRB,Independent Bureau,1187,907,135382,2.08,2.09,2.08,3.07,1.12,4.16,7.84,2340,61,https://modsignaldata.com/states/delaware/
-DC,District of Columbia,NCCI,NCCI State,885,523,84337,2.47,1.99,2.01,3.6,0.0,2.33,5.54,1448,56,https://modsignaldata.com/states/district-of-columbia/
-FL,Florida,NCCI,NCCI State,21254,17203,2530254,2.51,2.31,2.24,3.44,0.88,3.57,6.84,48143,2216,https://modsignaldata.com/states/florida/
-GA,Georgia,NCCI,NCCI State,11875,9538,1450988,2.04,1.98,1.93,3.08,0.57,3.13,6.39,24635,1046,https://modsignaldata.com/states/georgia/
-HI,Hawaii,NCCI,NCCI State,2130,1384,150504,3.48,3.22,3.16,4.27,0.31,4.34,8.09,3542,13,https://modsignaldata.com/states/hawaii/
-ID,Idaho,NCCI,NCCI State,2506,1910,206887,2.96,2.72,2.76,4.57,1.28,4.72,8.55,4963,197,https://modsignaldata.com/states/idaho/
-IL,Illinois,NCCI,NCCI State,17067,13831,2172000,2.59,2.59,2.46,3.83,1.13,3.99,7.6,44330,1064,https://modsignaldata.com/states/illinois/
-IN,Indiana,ICRB,Independent Bureau,9755,8288,1205215,2.06,1.91,1.97,3.3,0.71,3.33,6.55,20853,11,https://modsignaldata.com/states/indiana/
-IA,Iowa,NCCI,NCCI State,5964,4923,558061,2.53,2.25,2.14,3.74,0.7,3.71,7.39,10249,7,https://modsignaldata.com/states/iowa/
-KS,Kansas,NCCI,NCCI State,3954,3358,396212,2.31,2.27,2.16,3.51,0.61,3.42,6.92,7635,327,https://modsignaldata.com/states/kansas/
-KY,Kentucky,NCCI,NCCI State,6387,5323,691317,2.44,2.25,2.16,3.68,0.4,3.0,6.1,12954,9,https://modsignaldata.com/states/kentucky/
-LA,Louisiana,NCCI,NCCI State,4976,4058,551893,1.1,1.06,0.94,1.81,0.0,1.45,4.24,4576,341,https://modsignaldata.com/states/louisiana/
-ME,Maine,NCCI,NCCI State,1986,1539,156094,4.76,4.59,4.13,6.21,2.83,6.52,11.42,5304,119,https://modsignaldata.com/states/maine/
-MD,Maryland,NCCI,NCCI State,5676,4408,633754,2.46,2.74,2.7,4.06,1.3,4.34,8.0,14284,23,https://modsignaldata.com/states/maryland/
-MA,Massachusetts,WCRIBMA,Independent Bureau,7293,6086,964752,2.37,2.28,2.26,3.48,1.19,3.98,7.98,17858,356,https://modsignaldata.com/states/massachusetts/
-MI,Michigan,CAOM,Independent Bureau,13701,11773,1678958,2.24,2.12,2.05,3.4,0.78,3.57,7.25,29741,10,https://modsignaldata.com/states/michigan/
-MN,Minnesota,MWCIA,Independent Bureau,12914,10601,1332131,2.19,2.05,1.99,3.52,0.0,3.48,7.13,22024,9,https://modsignaldata.com/states/minnesota/
-MS,Mississippi,NCCI,NCCI State,3006,2501,331671,1.97,1.8,1.67,2.81,0.0,2.35,5.09,5096,284,https://modsignaldata.com/states/mississippi/
-MO,Missouri,NCCI,NCCI State,7606,6290,843354,2.36,2.3,2.22,3.68,0.64,3.64,7.4,16001,552,https://modsignaldata.com/states/missouri/
-MT,Montana,NCCI,NCCI State,1301,1005,88437,3.21,3.17,3.12,5.21,1.69,5.4,9.94,2330,87,https://modsignaldata.com/states/montana/
-NE,Nebraska,NCCI,NCCI State,2858,2246,267690,2.23,2.07,2.03,3.56,0.54,3.31,7.19,4743,273,https://modsignaldata.com/states/nebraska/
-NV,Nevada,NCCI,NCCI State,3886,2967,491281,3.19,3.09,2.96,4.38,1.43,4.48,8.12,12387,8,https://modsignaldata.com/states/nevada/
-NH,New Hampshire,NCCI,NCCI State,1982,1664,193326,2.56,2.42,2.47,4.28,1.72,5.13,9.58,3960,108,https://modsignaldata.com/states/new-hampshire/
-NJ,New Jersey,NJCRIB,Independent Bureau,8117,6647,1056906,2.79,2.71,2.55,3.84,1.16,4.22,7.92,22637,451,https://modsignaldata.com/states/new-jersey/
-NM,New Mexico,NCCI,NCCI State,1999,1598,158294,2.36,2.4,1.99,3.24,0.0,3.58,7.05,2765,20,https://modsignaldata.com/states/new-mexico/
-NY,New York,NYCIRB,Independent Bureau,16496,13096,2149115,2.75,2.5,2.34,3.66,1.07,4.02,7.7,40316,850,https://modsignaldata.com/states/new-york/
-NC,North Carolina,NCRB,Independent Bureau,14225,11333,1479945,2.09,2.13,1.91,3.12,0.25,2.98,6.06,24274,33,https://modsignaldata.com/states/north-carolina/
-ND,North Dakota,ND WSI,Monopolistic State Fund,1430,1135,111039,1.99,1.9,1.65,3.63,0.0,2.56,5.29,1606,136,https://modsignaldata.com/states/north-dakota/
-OH,Ohio,Ohio BWC,Monopolistic State Fund,17022,14200,1939751,1.96,1.76,1.66,2.9,0.0,2.75,5.82,27862,1380,https://modsignaldata.com/states/ohio/
-OK,Oklahoma,NCCI,NCCI State,3914,3178,373179,2.27,2.28,2.07,3.38,0.43,3.39,7.46,7022,404,https://modsignaldata.com/states/oklahoma/
-OR,Oregon,NCCI,NCCI State,6737,5238,603734,3.28,3.11,3.04,4.53,1.76,5.1,9.28,15348,11,https://modsignaldata.com/states/oregon/
-PA,Pennsylvania,PCRB,Independent Bureau,16283,13580,1965158,2.55,2.49,2.34,3.75,1.14,4.05,7.52,38433,1337,https://modsignaldata.com/states/pennsylvania/
-RI,Rhode Island,NCCI,NCCI State,1203,1019,149152,3.14,3.26,2.71,4.04,1.82,4.86,8.56,3428,63,https://modsignaldata.com/states/rhode-island/
-SC,South Carolina,NCCI,NCCI State,6314,5077,737648,2.03,2.06,2.02,3.25,0.92,3.4,6.42,12790,16,https://modsignaldata.com/states/south-carolina/
-SD,South Dakota,NCCI,NCCI State,1493,1168,120677,2.69,2.56,2.21,4.42,0.95,4.0,7.54,2237,119,https://modsignaldata.com/states/south-dakota/
-TN,Tennessee,NCCI,NCCI State,8682,7201,1358335,1.76,1.7,1.6,2.53,0.61,3.21,6.42,18194,11,https://modsignaldata.com/states/tennessee/
-TX,Texas,NCCI / TDI,NCCI State (Elective),32577,25990,3765839,1.93,1.97,1.96,2.86,0.12,3.2,6.44,66212,3000,https://modsignaldata.com/states/texas/
-UT,Utah,NCCI,NCCI State,3629,2876,481894,2.11,2.11,1.82,3.19,0.31,3.34,6.66,7342,10,https://modsignaldata.com/states/utah/
-VT,Vermont,NCCI,NCCI State,799,635,66631,3.41,3.22,3.03,5.13,2.59,6.01,10.27,1677,0,https://modsignaldata.com/states/vermont/
-VA,Virginia,NCCI,NCCI State,9912,7909,1147108,2.2,2.23,2.11,3.34,0.49,3.33,6.78,20446,72,https://modsignaldata.com/states/virginia/
-WA,Washington,WA L&I,Monopolistic State Fund,9379,7212,1027451,3.6,3.41,3.36,4.83,1.96,5.42,9.82,28982,24,https://modsignaldata.com/states/washington/
-WV,West Virginia,NCCI,NCCI State,1818,1469,182066,2.31,2.53,2.05,3.82,0.33,3.4,7.59,3213,176,https://modsignaldata.com/states/west-virginia/
-WI,Wisconsin,WCRB,Independent Bureau,9546,8222,947032,2.23,2.24,2.14,3.57,0.96,3.59,6.81,17807,668,https://modsignaldata.com/states/wisconsin/
-WY,Wyoming,WY DWS,Monopolistic State Fund,712,524,45453,2.33,2.26,2.27,3.97,0.0,3.61,6.61,909,5,https://modsignaldata.com/states/wyoming/
+state_abbr,state_name,rating_bureau,bureau_type,filings_2025,validated_sites_2025,employees_2025,dart_2023,dart_2024,dart_2025,trir_2025,p50_dart_2025,p75_dart_2025,p90_dart_2025,dart_cases_2025,federal_sir_2024_2025,source_url,peer_report_url,facility_brief_url
+AL,Alabama,NCCI,NCCI State,5700,4790,590235,2.05,1.93,1.81,2.87,0.45,3.0,6.17,9882,613,https://modsignaldata.com/states/alabama/,https://modsignaldata.com/peer-report/?state=AL&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+AK,Alaska,NCCI,NCCI State,1817,1119,107504,2.45,2.5,2.3,3.83,0.0,2.87,6.94,2167,15,https://modsignaldata.com/states/alaska/,https://modsignaldata.com/peer-report/?state=AK&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+AZ,Arizona,NCCI,NCCI State,8464,6489,939381,2.43,2.43,2.3,3.63,0.61,3.75,7.11,18361,14,https://modsignaldata.com/states/arizona/,https://modsignaldata.com/peer-report/?state=AZ&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+AR,Arkansas,NCCI,NCCI State,3509,2901,360776,1.77,1.67,1.49,2.73,0.0,2.38,5.21,4829,357,https://modsignaldata.com/states/arkansas/,https://modsignaldata.com/peer-report/?state=AR&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+CA,California,WCIRB,Independent Bureau,43879,32145,5947989,2.86,2.56,2.45,3.64,1.53,4.87,8.97,124253,88,https://modsignaldata.com/states/california/,https://modsignaldata.com/peer-report/?state=CA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+CO,Colorado,NCCI,NCCI State,7212,5656,662938,2.86,2.71,2.65,4.13,0.96,4.42,8.32,15142,489,https://modsignaldata.com/states/colorado/,https://modsignaldata.com/peer-report/?state=CO&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+CT,Connecticut,NCCI,NCCI State,5320,4248,613797,3.33,3.36,3.03,4.56,1.77,5.07,9.37,15000,188,https://modsignaldata.com/states/connecticut/,https://modsignaldata.com/peer-report/?state=CT&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+DE,Delaware,DCRB,Independent Bureau,1187,907,135382,2.08,2.09,2.08,3.07,1.12,4.16,7.84,2340,61,https://modsignaldata.com/states/delaware/,https://modsignaldata.com/peer-report/?state=DE&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+DC,District of Columbia,NCCI,NCCI State,885,523,84337,2.47,1.99,2.01,3.6,0.0,2.33,5.54,1448,56,https://modsignaldata.com/states/district-of-columbia/,https://modsignaldata.com/peer-report/?state=DC&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+FL,Florida,NCCI,NCCI State,21254,17203,2530254,2.51,2.31,2.24,3.44,0.88,3.57,6.84,48143,2216,https://modsignaldata.com/states/florida/,https://modsignaldata.com/peer-report/?state=FL&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+GA,Georgia,NCCI,NCCI State,11875,9538,1450988,2.04,1.98,1.93,3.08,0.57,3.13,6.39,24635,1046,https://modsignaldata.com/states/georgia/,https://modsignaldata.com/peer-report/?state=GA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+HI,Hawaii,NCCI,NCCI State,2130,1384,150504,3.48,3.22,3.16,4.27,0.31,4.34,8.09,3542,13,https://modsignaldata.com/states/hawaii/,https://modsignaldata.com/peer-report/?state=HI&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+ID,Idaho,NCCI,NCCI State,2506,1910,206887,2.96,2.72,2.76,4.57,1.28,4.72,8.55,4963,197,https://modsignaldata.com/states/idaho/,https://modsignaldata.com/peer-report/?state=ID&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+IL,Illinois,NCCI,NCCI State,17067,13831,2172000,2.59,2.59,2.46,3.83,1.13,3.99,7.6,44330,1064,https://modsignaldata.com/states/illinois/,https://modsignaldata.com/peer-report/?state=IL&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+IN,Indiana,ICRB,Independent Bureau,9755,8288,1205215,2.06,1.91,1.97,3.3,0.71,3.33,6.55,20853,11,https://modsignaldata.com/states/indiana/,https://modsignaldata.com/peer-report/?state=IN&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+IA,Iowa,NCCI,NCCI State,5964,4923,558061,2.53,2.25,2.14,3.74,0.7,3.71,7.39,10249,7,https://modsignaldata.com/states/iowa/,https://modsignaldata.com/peer-report/?state=IA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+KS,Kansas,NCCI,NCCI State,3954,3358,396212,2.31,2.27,2.16,3.51,0.61,3.42,6.92,7635,327,https://modsignaldata.com/states/kansas/,https://modsignaldata.com/peer-report/?state=KS&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+KY,Kentucky,NCCI,NCCI State,6387,5323,691317,2.44,2.25,2.16,3.68,0.4,3.0,6.1,12954,9,https://modsignaldata.com/states/kentucky/,https://modsignaldata.com/peer-report/?state=KY&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+LA,Louisiana,NCCI,NCCI State,4976,4058,551893,1.1,1.06,0.94,1.81,0.0,1.45,4.24,4576,341,https://modsignaldata.com/states/louisiana/,https://modsignaldata.com/peer-report/?state=LA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+ME,Maine,NCCI,NCCI State,1986,1539,156094,4.76,4.59,4.13,6.21,2.83,6.52,11.42,5304,119,https://modsignaldata.com/states/maine/,https://modsignaldata.com/peer-report/?state=ME&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MD,Maryland,NCCI,NCCI State,5676,4408,633754,2.46,2.74,2.7,4.06,1.3,4.34,8.0,14284,23,https://modsignaldata.com/states/maryland/,https://modsignaldata.com/peer-report/?state=MD&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MA,Massachusetts,WCRIBMA,Independent Bureau,7293,6086,964752,2.37,2.28,2.26,3.48,1.19,3.98,7.98,17858,356,https://modsignaldata.com/states/massachusetts/,https://modsignaldata.com/peer-report/?state=MA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MI,Michigan,CAOM,Independent Bureau,13701,11773,1678958,2.24,2.12,2.05,3.4,0.78,3.57,7.25,29741,10,https://modsignaldata.com/states/michigan/,https://modsignaldata.com/peer-report/?state=MI&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MN,Minnesota,MWCIA,Independent Bureau,12914,10601,1332131,2.19,2.05,1.99,3.52,0.0,3.48,7.13,22024,9,https://modsignaldata.com/states/minnesota/,https://modsignaldata.com/peer-report/?state=MN&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MS,Mississippi,NCCI,NCCI State,3006,2501,331671,1.97,1.8,1.67,2.81,0.0,2.35,5.09,5096,284,https://modsignaldata.com/states/mississippi/,https://modsignaldata.com/peer-report/?state=MS&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MO,Missouri,NCCI,NCCI State,7606,6290,843354,2.36,2.3,2.22,3.68,0.64,3.64,7.4,16001,552,https://modsignaldata.com/states/missouri/,https://modsignaldata.com/peer-report/?state=MO&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+MT,Montana,NCCI,NCCI State,1301,1005,88437,3.21,3.17,3.12,5.21,1.69,5.4,9.94,2330,87,https://modsignaldata.com/states/montana/,https://modsignaldata.com/peer-report/?state=MT&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NE,Nebraska,NCCI,NCCI State,2858,2246,267690,2.23,2.07,2.03,3.56,0.54,3.31,7.19,4743,273,https://modsignaldata.com/states/nebraska/,https://modsignaldata.com/peer-report/?state=NE&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NV,Nevada,NCCI,NCCI State,3886,2967,491281,3.19,3.09,2.96,4.38,1.43,4.48,8.12,12387,8,https://modsignaldata.com/states/nevada/,https://modsignaldata.com/peer-report/?state=NV&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NH,New Hampshire,NCCI,NCCI State,1982,1664,193326,2.56,2.42,2.47,4.28,1.72,5.13,9.58,3960,108,https://modsignaldata.com/states/new-hampshire/,https://modsignaldata.com/peer-report/?state=NH&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NJ,New Jersey,NJCRIB,Independent Bureau,8117,6647,1056906,2.79,2.71,2.55,3.84,1.16,4.22,7.92,22637,451,https://modsignaldata.com/states/new-jersey/,https://modsignaldata.com/peer-report/?state=NJ&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NM,New Mexico,NCCI,NCCI State,1999,1598,158294,2.36,2.4,1.99,3.24,0.0,3.58,7.05,2765,20,https://modsignaldata.com/states/new-mexico/,https://modsignaldata.com/peer-report/?state=NM&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NY,New York,NYCIRB,Independent Bureau,16496,13096,2149115,2.75,2.5,2.34,3.66,1.07,4.02,7.7,40316,850,https://modsignaldata.com/states/new-york/,https://modsignaldata.com/peer-report/?state=NY&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+NC,North Carolina,NCRB,Independent Bureau,14225,11333,1479945,2.09,2.13,1.91,3.12,0.25,2.98,6.06,24274,33,https://modsignaldata.com/states/north-carolina/,https://modsignaldata.com/peer-report/?state=NC&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+ND,North Dakota,ND WSI,Monopolistic State Fund,1430,1135,111039,1.99,1.9,1.65,3.63,0.0,2.56,5.29,1606,136,https://modsignaldata.com/states/north-dakota/,https://modsignaldata.com/peer-report/?state=ND&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+OH,Ohio,Ohio BWC,Monopolistic State Fund,17022,14200,1939751,1.96,1.76,1.66,2.9,0.0,2.75,5.82,27862,1380,https://modsignaldata.com/states/ohio/,https://modsignaldata.com/peer-report/?state=OH&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+OK,Oklahoma,NCCI,NCCI State,3914,3178,373179,2.27,2.28,2.07,3.38,0.43,3.39,7.46,7022,404,https://modsignaldata.com/states/oklahoma/,https://modsignaldata.com/peer-report/?state=OK&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+OR,Oregon,NCCI,NCCI State,6737,5238,603734,3.28,3.11,3.04,4.53,1.76,5.1,9.28,15348,11,https://modsignaldata.com/states/oregon/,https://modsignaldata.com/peer-report/?state=OR&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+PA,Pennsylvania,PCRB,Independent Bureau,16283,13580,1965158,2.55,2.49,2.34,3.75,1.14,4.05,7.52,38433,1337,https://modsignaldata.com/states/pennsylvania/,https://modsignaldata.com/peer-report/?state=PA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+RI,Rhode Island,NCCI,NCCI State,1203,1019,149152,3.14,3.26,2.71,4.04,1.82,4.86,8.56,3428,63,https://modsignaldata.com/states/rhode-island/,https://modsignaldata.com/peer-report/?state=RI&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+SC,South Carolina,NCCI,NCCI State,6314,5077,737648,2.03,2.06,2.02,3.25,0.92,3.4,6.42,12790,16,https://modsignaldata.com/states/south-carolina/,https://modsignaldata.com/peer-report/?state=SC&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+SD,South Dakota,NCCI,NCCI State,1493,1168,120677,2.69,2.56,2.21,4.42,0.95,4.0,7.54,2237,119,https://modsignaldata.com/states/south-dakota/,https://modsignaldata.com/peer-report/?state=SD&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+TN,Tennessee,NCCI,NCCI State,8682,7201,1358335,1.76,1.7,1.6,2.53,0.61,3.21,6.42,18194,11,https://modsignaldata.com/states/tennessee/,https://modsignaldata.com/peer-report/?state=TN&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+TX,Texas,NCCI / TDI,NCCI State (Elective),32577,25990,3765839,1.93,1.97,1.96,2.86,0.12,3.2,6.44,66212,3000,https://modsignaldata.com/states/texas/,https://modsignaldata.com/peer-report/?state=TX&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+UT,Utah,NCCI,NCCI State,3629,2876,481894,2.11,2.11,1.82,3.19,0.31,3.34,6.66,7342,10,https://modsignaldata.com/states/utah/,https://modsignaldata.com/peer-report/?state=UT&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+VT,Vermont,NCCI,NCCI State,799,635,66631,3.41,3.22,3.03,5.13,2.59,6.01,10.27,1677,0,https://modsignaldata.com/states/vermont/,https://modsignaldata.com/peer-report/?state=VT&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+VA,Virginia,NCCI,NCCI State,9912,7909,1147108,2.2,2.23,2.11,3.34,0.49,3.33,6.78,20446,72,https://modsignaldata.com/states/virginia/,https://modsignaldata.com/peer-report/?state=VA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+WA,Washington,WA L&I,Monopolistic State Fund,9379,7212,1027451,3.6,3.41,3.36,4.83,1.96,5.42,9.82,28982,24,https://modsignaldata.com/states/washington/,https://modsignaldata.com/peer-report/?state=WA&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+WV,West Virginia,NCCI,NCCI State,1818,1469,182066,2.31,2.53,2.05,3.82,0.33,3.4,7.59,3213,176,https://modsignaldata.com/states/west-virginia/,https://modsignaldata.com/peer-report/?state=WV&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+WI,Wisconsin,WCRB,Independent Bureau,9546,8222,947032,2.23,2.24,2.14,3.57,0.96,3.59,6.81,17807,668,https://modsignaldata.com/states/wisconsin/,https://modsignaldata.com/peer-report/?state=WI&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing
+WY,Wyoming,WY DWS,Monopolistic State Fund,712,524,45453,2.33,2.26,2.27,3.97,0.0,3.61,6.61,909,5,https://modsignaldata.com/states/wyoming/,https://modsignaldata.com/peer-report/?state=WY&via=csvstate,https://modsignaldata.com/?via=csvstate#pricing

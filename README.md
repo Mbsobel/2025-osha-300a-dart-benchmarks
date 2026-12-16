@@ -2,6 +2,14 @@
 
 The rate comparisons cover 318,981 establishment filings in the 50 states and District of Columbia. They contain 872,530 DART cases and 1,375,574 recordable cases over 78,961,105,089 hours. The pooled DART rate is **2.21** and the pooled total recordable incident rate is **3.48** per 200,000 hours. These are ModSignal estimates for the included filings. A company may operate several establishments.
 
+## Free downloads and peer comparisons
+
+Open the [six-digit industry CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-naics6.csv?v=20261215&via=github&place=github), [four-digit industry CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-naics4.csv?v=20261215&via=github&place=github) or [state CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-state.csv?v=20261215&via=github&place=github). The same three files remain in this repository under CC BY 4.0. No sign-in or email required.
+
+[View a free industry and state comparison](https://modsignaldata.com/peer-report/?via=github&place=github) and print it, or request an email copy. A single follow-up is optional. The industry rate covers the U.S. and the state rate covers all industries.
+
+The December 15 update appends two optional URL columns. The first, `peer_report_url`, opens the comparison with the row’s industry or state selected. The second, `facility_brief_url`, links to the [paid one-facility meeting brief](https://modsignaldata.com/?via=github#pricing). All prior fields, their order and their values are preserved. Imports with a fixed column count should select fields by name.
+
 ## Source and coverage
 
 The [OSHA Injury Tracking Application](https://www.osha.gov/itadata) [2025 summary CSV](https://www.osha.gov/sites/default/largefiles/ITA_300A_Summary_Data_2025_through_08-31-2026.csv) covers submissions through August 31, 2026. The 88,383,913-byte download has SHA-256 `9ea2ee5d7265cddf753d22633af17d4aaba4ab81629341462a8c9912d19a99fc`.
