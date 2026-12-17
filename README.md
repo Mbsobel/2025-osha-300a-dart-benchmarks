@@ -4,11 +4,17 @@ The rate comparisons cover 318,981 establishment filings in the 50 states and Di
 
 ## Free downloads and peer comparisons
 
-Open the [six-digit industry CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-naics6.csv?v=20261215&via=github&place=github), [four-digit industry CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-naics4.csv?v=20261215&via=github&place=github) or [state CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-state.csv?v=20261215&via=github&place=github). The same three files remain in this repository under CC BY 4.0. No sign-in or email required.
+Open the [six-digit industry CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-naics6.csv?v=20261217&via=github&place=github), [four-digit industry CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-naics4.csv?v=20261215&via=github&place=github) or [state CSV](https://modsignaldata.com/data/modsignal-2025-osha-benchmarks-by-state.csv?v=20261215&via=github&place=github). The same three files remain in this repository under CC BY 4.0. No sign-in or email required.
 
 [View a free industry and state comparison](https://modsignaldata.com/peer-report/?via=github&place=github) and print it, or request an email copy. A single follow-up is optional. The industry rate covers the U.S. and the state rate covers all industries.
 
 The December 15 update appends two optional URL columns. The first, `peer_report_url`, opens the comparison with the row’s industry or state selected. The second, `facility_brief_url`, links to the [paid one-facility meeting brief](https://modsignaldata.com/?via=github#pricing). All prior fields, their order and their values are preserved. Imports with a fixed column count should select fields by name.
+
+## Six-digit industry names
+
+Earlier downloads used descriptions entered by filers. For example, code 336212 showed a used-car label. The correct title is Truck Trailer Manufacturing. Code 441120 is Used Car Dealers. Code 424420 is Packaged Frozen Food Merchant Wholesalers.
+
+We now display the newest [Census NAICS title](https://www.census.gov/naics/) available for each exact code in the [2012, 2017 and 2022 editions accepted by OSHA](https://www.osha.gov/injuryreporting/faqs). The display title does not establish which edition a filer used. Match rows by code. Different codes can share a title. The correction changes only `industry_title` in the six-digit CSV. Codes, counts, rates, percentiles and links remain unchanged.
 
 ## Source and coverage
 
